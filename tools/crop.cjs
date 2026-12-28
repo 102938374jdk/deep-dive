@@ -1,0 +1,1 @@
+const {createCanvas,loadImage}=require('@napi-rs/canvas'),fs=require('fs');const [,,f,o,x,y,w,h]=process.argv;loadImage('out/'+f).then(i=>{const C=createCanvas(w*2,h*2);C.getContext('2d').drawImage(i,+x,+y,+w,+h,0,0,w*2,h*2);fs.writeFileSync('out/'+o,C.toBuffer('image/png'))});

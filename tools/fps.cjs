@@ -1,0 +1,8 @@
+// 實測流暢度（開 GPU）：各深度與每個場景的每秒張數
+const {chromium}=require('../../scholar-duel/tests/node_modules/playwright-core'),path=require('path');
+(async()=>{const srv=await chromium.launchServer({channel:'msedge',args:['--mute-audio','--disable-extensions','--enable-gpu','--ignore-gpu-blocklist','--use-angle=d3d11']}),b=await chromium.connect(srv.wsEndpoint()),bye=c=>{srv.kill().finally(()=>process.exit(c));setTimeout(()=>process.exit(c),4000)};process.on('unhandledRejection',e=>{console.log('!!',e.message.split('\n')[0]);bye(1)});setTimeout(()=>{console.log('!! 超時');bye(1)},85000),p=await b.newPage({viewport:{width:1440,height:860}});
+await p.goto('file:///'+path.join(__dirname,'../index.html').replace(/\\/g,'/'),{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>__dive.warm.done,null,{timeout:40000});console.log('備圖完成 ms',await p.evaluate(()=>__dive.warm.ms));
+const f=ms=>p.evaluate(ms=>new Promise(r=>{let n=0,t0=performance.now();(function q(){n++;performance.now()-t0<ms?requestAnimationFrame(q):r(Math.round(n*1000/(performance.now()-t0)))})()}),ms);
+for(const d of[5,120,600,1500,2900,5000,9000]){await p.evaluate(d=>__dive.go(__dive.yOf(d)+__dive.start()),d);await p.waitForTimeout(400);console.log(d+'m',await f(900))}
+const ids=await p.evaluate(()=>__dive.all.filter(a=>a.kind=='c').map(a=>a.o.id)),bad=[];for(const id of ids){await p.evaluate(id=>__dive.open(__dive.all.find(a=>a.o.id==id).o),id);for(let i=0;i<3;i++){await p.evaluate(i=>__dive.page(i),i);await p.waitForTimeout(120);const v=await f(260);if(v<30)bad.push(id+(i+1)+':'+v)}}
+console.log('低於 30 張：',bad.join(' ')||'無');await Promise.race([srv.kill(),new Promise(r=>setTimeout(r,3000))]);process.exit()})();

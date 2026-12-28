@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>下潛一萬米</title>
+<meta name="claude:search" content="互動科普網站：整頁是一片海，往下捲就是下潛，從海面到馬里亞納海溝 10,935 公尺。200 公尺以下全黑，游標變成探照燈，找到生物點開，是三頁會動、可以玩的手繪繪本。附潛水日誌。類似 The Deep Sea 深海捲動網頁。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sea" aria-hidden="true"></canvas>
+<div id="space"></div>
+
+<header id="hero">
+  <h1>下潛一萬米</h1>
+  <p>從海面到地球最深的地方，路上有 <b id="total">48</b> 種生物在等你找。</p>
+</header>
+
+<div id="band" aria-hidden="true"><b></b><span></span></div>
+
+<div id="hud" aria-live="off"><strong id="dep">0</strong><span>公尺</span><em id="atm"></em><em id="zone"></em></div>
+<div id="gauge" aria-hidden="true"><i id="sub"></i></div>
+
+<button id="dive"><span id="diveT">開始下潛</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7"/></svg></button>
+<button id="logBtn" aria-expanded="false" aria-controls="log">潛水日誌 <b id="cnt">0</b></button>
+<button id="snd" aria-pressed="false" aria-label="聲音"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="on" d="M16 8.5a5 5 0 010 7M18.5 6a9 9 0 010 12"/><path class="off" d="M16 9l5 6M21 9l-5 6"/></svg></button>
+
+<div id="tip" role="status" hidden></div>
+
+<section id="end" hidden>
+  <h2>你到底了</h2><p id="endP"></p><button id="up">浮回海面</button>
+</section>
+
+<aside id="log" aria-label="潛水日誌" inert>
+  <div class="logTop"><h2>潛水日誌</h2><button id="logX" aria-label="收起日誌">收起</button></div>
+  <div id="logList"></div>
+</aside>
+
+<dialog id="book" aria-labelledby="bN">
+  <div class="stage"><canvas id="scene"></canvas><span id="bTip"></span></div>
+  <div class="txt">
+    <div class="who"><h2 id="bN"></h2><i id="bL"></i><span id="bM"></span></div>
+    <h3 id="bH"></h3><p id="bP"></p>
+    <details id="bS"><summary>資料來源</summary><ul></ul></details>
+    <nav><button id="prev">上一頁</button><span id="dots"></span><button id="next">下一頁</button></nav>
+  </div>
+  <button id="bX" aria-label="關閉"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</dialog>
+
+<script src="sea.js"></script>
+<script src="zones/env.js"></script>
+<script src="zones/z1.js"></script><script src="zones/z1b.js"></script><script src="zones/z2.js"></script><script src="zones/z3.js"></script><script src="zones/z4.js"></script>
+<script src="zones/z5.js"></script><script src="zones/z6.js"></script><script src="zones/z7.js"></script><script src="zones/z8.js"></script>
+<script src="zones/marks.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>

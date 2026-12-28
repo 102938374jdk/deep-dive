@@ -1,0 +1,2 @@
+// node tools/sheet.cjs 輸出 寬 欄 圖1 圖2… 併圖
+const {createCanvas,loadImage}=require('@napi-rs/canvas'),fs=require('fs');const [,,o,w,n,...f]=process.argv;(async()=>{const I=await Promise.all(f.map(x=>loadImage('out/'+x)));const W=+w,H=Math.max(...I.map(i=>i.height*W/i.width)),C=createCanvas(W*n,H*Math.ceil(I.length/n)),c=C.getContext('2d');I.forEach((i,k)=>c.drawImage(i,k%n*W,(k/n|0)*H,W,i.height*W/i.width));fs.writeFileSync('out/'+o,C.toBuffer('image/png'))})();

@@ -1,0 +1,8 @@
+// 開場逐秒張數＋各深度＋記憶體
+const {chromium}=require('../../scholar-duel/tests/node_modules/playwright-core'),path=require('path'),os=require('os');
+(async()=>{const srv=await chromium.launchServer({channel:'msedge',args:['--mute-audio','--disable-extensions','--enable-gpu','--ignore-gpu-blocklist','--use-angle=d3d11']}),b=await chromium.connect(srv.wsEndpoint()),bye=c=>{srv.kill().finally(()=>process.exit(c));setTimeout(()=>process.exit(c),4000)};process.on('unhandledRejection',e=>{console.log('!!',e.message.split('\n')[0]);bye(1)});setTimeout(()=>{console.log('!! 超時');bye(1)},85000);
+const p=await b.newPage({viewport:{width:1440,height:860}});p.on('crash',()=>console.log('!! 當掉，系統剩',os.freemem()/1e6|0,'MB'));await p.addInitScript(()=>{window.F=[];let n=0,t=performance.now();(function q(){n++;const k=performance.now();if(k-t>1000){F.push(Math.round(n*1000/(k-t)));n=0;t=k}requestAnimationFrame(q)})()});
+const mem=async()=>`[JS ${await p.evaluate(()=>performance.memory.usedJSHeapSize/1e6|0)}MB 系統剩 ${os.freemem()/1e6|0}MB]`;
+await p.goto('file:///'+path.join(__dirname,'../index.html').replace(/\\/g,'/'),{waitUntil:'domcontentloaded'});await p.waitForTimeout(9000);console.log('開場',await p.evaluate(()=>F.join(' ')+' 備圖 '+__dive.warm.ms+' 寬 '+document.getElementById('sea').width),await mem());
+for(const d of[5,120,600,1500,2900,5000,9000]){await p.evaluate(d=>{__dive.go(__dive.yOf(d)+__dive.start());F.length=0},d);await p.waitForTimeout(3100);console.log(d+'m',await p.evaluate(()=>F.join('/')),await mem())}
+await Promise.race([srv.kill(),new Promise(r=>setTimeout(r,3000))]);process.exit()})();

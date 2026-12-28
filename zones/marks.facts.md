@@ -1,0 +1,34 @@
+# 深度標尺查證（2026-12-28）
+- 濟州海女潛約 10 公尺、憋氣約一分鐘、有人八十多歲 | https://ich.unesco.org/en/RL/culture-of-jeju-haenyeo-women-divers-01068 | goes diving 10m under the sea / holding their breath for just one minute for every dive / some aged in their 80s
+- 休閒潛水 40 公尺，氣體密度五倍 | https://www.naui.org/understanding-recreational-limits/ | At 40 meters (130 feet), the density of the gas we breathe is five times what it was at the surface
+- 台灣海峽平均約 50 公尺 | https://www.frontiersin.org/articles/10.3389/fmars.2024.1368181/full | approximately 175 km wide, 350 km long, and, on average, 50 m deep
+- 台灣海峽平均約 60 公尺（兩說並存，內文寫五、六十公尺） | https://scholars.lib.ntu.edu.tw/bitstreams/943b397a-5927-493f-b5be-2c55a4bbd5b0/download | average 60m in water depth（已打開 PDF 讀到，引 Off 1963）
+- 二十層公寓 | 換算 | 60 公尺 ÷ 每層約 3 公尺
+- 無蹼恆重自由潛水 103 公尺，Petar Klovar，2025-05-26；2026 年未查到更新紀錄 | https://www.guinnessworldrecords.com/world-records/freediving-constant-weight-without-fins-men | 103 metres … 26 May 2025, Sharm El-Sheikh
+- 200 公尺以下無法行光合作用 | https://oceanservice.noaa.gov/facts/light_travel.html | Such a minuscule amount of light penetrates beyond a depth of 200 meters that photosynthesis is no longer possible
+- 陽光最多約到 1,000 公尺 | https://oceanservice.noaa.gov/facts/light_travel.html | may travel about 1,000 meters into the ocean under the right conditions
+- 無限制自由潛水 253 公尺，2012-06-06，Herbert Nitsch，嚴重減壓症（已改：253.2 取整、「抱著重錘」改為加重滑橇） | https://www.guinnessworldrecords.com/world-records/673884-deepest-no-limit-freedive-male ； https://www.history.com/articles/freediver-herbert-nitsch-deepest-freedive | 253 m (830 ft) … severe decompression sickness / rides a weighted sled / no longer officially recorded due to the extreme risk involved
+- 水肺最深 332.35 公尺，Ahmed Gabr，2014-09-18 | https://www.guinnessworldrecords.com/world-records/deepest-scuba-dive-male | 332.35 m (1,090 ft 4.5 in)
+- 下潛約 12 分鐘、上升近 15 小時 | https://www.guinnessworldrecords.com/news/2014/9/ahmed-gabr-breaks-record-for-deepest-scuba-dive-at-more-than-1000-feet-60537.html | approximately 12 minutes to reach his record depth / nearly 15 hours
+- 台北 101 高 508 公尺 | https://www.skyscrapercenter.com/building/taipei-101/117 | Height 508 m
+- 潛水球 923 公尺，1934-08-15，鋼索懸吊，直徑 57 吋（1.45 公尺） | https://www.guinnessworldrecords.com/world-records/103457-first-deep-ocean-dive ； https://www.lindahall.org/about/news/scientist-of-the-day/frederick-otis-barton-jr/ | a then-record depth of 923 m (3,028 ft) / the steel cable (and telephone line) that connected it to the surface / 57" in diameter
+- 1977 加拉巴哥熱泉 2,500 公尺、白色大蛤、發現者為地質與地球化學家 | https://www.whoi.edu/feature/history-hydrothermal-vents/discovery/1977.html ； https://www.whoi.edu/oceanus/feature/nothing-could-diminish-the-excitement-of-seeing-the-animals-for-the-first-time | 2,500 meters deep / geologists and geochemists … had not expected to find spectacular colonies
+- 耐力號 3,008 公尺，1915 沉沒，船尾船名可見 | https://www.scientificamerican.com/article/legendary-shipwreck-of-shackletons-endurance-is-discovered-in-antarctic-waters/ | 9,869 feet (3,008 meters) / You can even see 'Endurance' arced across the stern
+- 鐵達尼號約 3,800 公尺，1985 美法團隊尋獲 | https://noaa.gov/node/10822 | depth of 12,500 feet or 3,800 meters
+- 玉山主峰 3,952 公尺 | https://www.cwa.gov.tw/V8/C/A/organ/46755.html | 玉山主峰海拔高度3952公尺，為東北亞第一高峰
+- 俾斯麥號 4,790 公尺，1989-06-08，船身坐正，主砲塔脫落 | https://kbismarck.com/wreck.html | 4,790 meters (15,700 feet) / rests upright embedded in mud
+- 保麗龍杯 5,000 公尺，三吋縮成約 1.5 吋 | https://oceanexplorer.noaa.gov/?p=28001 | 5,000 meters (3.1 miles) depth … about three inches … roughly 1.5 inches
+- 莫洛伊深淵約 5,550 公尺，2019-08-24，單人 | https://www.guinnessworldrecords.com/world-records/deepest-descent-in-the-sea-by-a-manned-vessel ； https://www.popsci.com/vescovo-five-deeps-expedition-complete/ | 5,551 m (18,212 ft) / Vescovo dove alone
+- 阿爾文號 6,500 公尺、最長十小時、99% 海床 | https://www.whoi.edu/what-we-do/explore/underwater-vehicles/hov-alvin/ | depth rating of 6,500m gives researchers in-person access to 99% of the ocean floor / dives lasting up to ten hours
+- 羅伯茲號 6,865 公尺（初估 6,895 已下修），1944-10-25 沉沒，2022-06-22 尋獲 | https://www.guinnessworldrecords.com/news/2022/7/worlds-deepest-shipwreck-found-almost-7-km-beneath-the-waves-710330 | 6,865 m (22,523 ft)
+- 深海挑戰者號試潛 8,221 公尺（新不列顛海溝，2012 年 3 月，單人），同月到挑戰者深淵 | https://deepseachallenge.com/expedition-journal/record-breaking-dive/ （探險隊自己的日誌，2012-03-07）； https://www.guinnessworldrecords.com/world-records/613583-first-dive-to-the-challenger-deep-by-a-crewed-vessel-solo （本次僅搜尋摘要） | a historic 26,972 feet (8,221 meters) / 10,908 metres (35,787 feet)
+- 聖母峰 8,848.86 公尺（取整 8,849），2020-12-08 中尼聯合公布；引用的是新聞報導，未找到測量機關原始文件 | https://www.aljazeera.com/news/2020/12/8/mt-everest-nepal-china-announce-revised-height-at-8848-metres | The new official height is 8,848.86 metres (29,032 feet)
+- 離最深處兩公里 | 換算 | 10,935 − 8,849 = 2,086
+- 的里雅斯特號約 9,400 公尺時窗裂 | https://spectrum.ieee.org/don-walsh-describes-the-trip-to-the-bottom-of-the-mariana-trench | A Plexiglas window in the flooded entrance tunnel had cracked under the pressure（美國海軍史料歸因於溫度變化，內文因此不寫原因）
+- 塑膠袋 10,898 公尺 | https://www.guinnessworldrecords.com/world-records/562338-deepest-plastic-debris-found-in-the-sea | found at a depth of 10,898 metres
+- 挑戰者深淵 10,935 ± 6 公尺，2020 年 6 月潛次 | https://repository.library.noaa.gov/view/noaa/33477 | the deepest observed seafloor depth was 10,935 m (±6 m at 95% C.I.) below mean sea level
+
+## 未採用
+- 飽和潛水 534 公尺：來源頁面打不開（403／轉址），不採用
+- 海纜 8,000 公尺：NEC 頁面 403，不採用
+- 海洋平均深度 3,682 公尺：NOAA 查到，但與鐵達尼、玉山太擠，沒放
